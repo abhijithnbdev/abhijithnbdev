@@ -4,7 +4,7 @@ Backend & AI developer working with Django, FastAPI, MySQL, and LLM-based workfl
 
 ---
 
-### 🛠 Tech Focus
+###  Tech Focus
 - **Backend:** Django, FastAPI, Python
 - **Databases:** MySQL, SQL, ChromaDB
 - **AI/ML:** RAG, LLM Integration, NLP
